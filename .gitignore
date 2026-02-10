@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+test_output/
+*.usda
+*.usdc
+*.usdz
+*.ply
+*.png
+!example_*.png
+.venv/
+venv/
+.idea/
+.vscode/

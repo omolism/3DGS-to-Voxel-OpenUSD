@@ -1,0 +1,5 @@
+# 3DGS to USD Pipeline
+# =====================
+
+numpy>=1.20.0
+Pillow>=9.0.0    # For color atlas PNG export
